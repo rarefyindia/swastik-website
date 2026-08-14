@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Swastik Foods Machinery</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- ==================== HEADER & NAVBAR ==================== -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Swastik <span>Foods</span></div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="contact.html" class="btn btn-primary">Contact Sales</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ==================== PAGE HERO ==================== -->
+    <section class="hero" style="padding: 100px 0;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Get In Touch</h1>
+                <p class="tagline">We're Here to Help You Find the Perfect Machinery Solution</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="contact section-padding">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Contact Information</h2>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-details">
+                            <h4>Phone Numbers</h4>
+                            <p><strong>+91 9773384302</strong><br><strong>+91 9773384303</strong><br><span style="font-size: 0.9rem; color: #aaa;">Available Monday to Saturday, 9 AM to 6 PM</span></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <h4>Office Address</h4>
+                            <p>Near Narayana e-Techno School<br>Panchsheel Nagar, Lohagal<br>Ajmer, Rajasthan 305001<br>India</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>info@swastikfoodsmachinery.com<br>(We respond within 24 hours)</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <div class="contact-details">
+                            <h4>Social Media</h4>
+                            <p>Instagram: @swastikfoodsmachinery<br>Facebook: @swastikfoodsmachinery</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">🏭</div>
+                        <div class="contact-details">
+                            <h4>Sister Company</h4>
+                            <p><strong>Sarveshwar Machine Tools</strong><br>Large Kitchen Machinery Solutions</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3>Send Us a Message</h3>
+                    <form onsubmit="handleContactSubmit(event)">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" placeholder="Your Full Name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="Your Phone Number" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="company">Company Name</label>
+                            <input type="text" id="company" name="company" placeholder="Your Company Name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="product">Interested Product *</label>
+                            <select id="product" name="product" required style="width: 100%; padding: 12px 15px; border: none; border-radius: 3px; font-family: inherit; background: rgba(255, 255, 255, 0.9); color: var(--matte-black); font-size: 1rem;">
+                                <option value="">-- Select a Product --</option>
+                                <option value="chapati">Automatic Chapati Making Machine (RR Series)</option>
+                                <option value="dough">2-in-1 Dough Kneading & Cutting Machine</option>
+                                <option value="custom">Custom Solution Needed</option>
+                                <option value="general">General Inquiry</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" placeholder="Tell us about your inquiry or requirements..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="form-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== MAP SECTION ==================== -->
+    <section class="section-padding" style="background: var(--light-steel-grey);">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 40px;">
+                <h2>Our Location</h2>
+                <p style="color: #555; margin-top: 15px;">Visit us at our facility in Ajmer, Rajasthan</p>
+            </div>
+            <div style="width: 100%; height: 400px; background: linear-gradient(135deg, var(--golden-wheat) 0%, var(--deep-red) 100%); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: rgba(255,255,255, 0.7); font-size: 1.2rem;">
+                📍 Google Map Integration Coming Soon
+            </div>
+            <p style="text-align: center; margin-top: 20px; color: #666; font-size: 0.9rem;">Interactive map will be displayed here with exact location and directions</p>
+        </div>
+    </section>
+
+    <!-- ==================== RESPONSE TIMES ==================== -->
+    <section class="section-padding">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 60px;">
+                <h2>How We'll Respond</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Quick Response</h3>
+                    <p>We typically respond to inquiries within 24 hours during business days.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💼</div>
+                    <h3>Professional Consultation</h3>
+                    <p>Our machinery experts will understand your requirements in detail and suggest the best solution.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Custom Quote</h3>
+                    <p>Receive a detailed quote with specifications tailored to your business needs.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤝</div>
+                    <h3>Ongoing Support</h3>
+                    <p>From purchase to installation and beyond, we're here to support your success.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FAQ SECTION ==================== -->
+    <section class="section-padding" style="background: linear-gradient(135deg, var(--light-steel-grey) 0%, var(--white) 100%);">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 60px;">
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div style="background: var(--white); padding: 25px; margin-bottom: 20px; border-radius: 5px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 4px solid var(--deep-red);">
+                    <h4 style="color: var(--deep-red); margin-bottom: 10px;">Do you offer custom machinery solutions?</h4>
+                    <p style="margin: 0; color: #666;">Yes! We specialize in creating custom machinery solutions tailored to your specific production requirements, space, and capacity needs. Contact us for a detailed consultation.</p>
+                </div>
+
+                <div style="background: var(--white); padding: 25px; margin-bottom: 20px; border-radius: 5px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 4px solid var(--deep-red);">
+                    <h4 style="color: var(--deep-red); margin-bottom: 10px;">What is the warranty period?</h4>
+                    <p style="margin: 0; color: #666;">All our products come with 1 year comprehensive warranty covering manufacturing defects and mechanical issues. Extended warranty options are available.</p>
+                </div>
+
+                <div style="background: var(--white); padding: 25px; margin-bottom: 20px; border-radius: 5px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 4px solid var(--deep-red);">
+                    <h4 style="color: var(--deep-red); margin-bottom: 10px;">Does installation and training come with the machine?</h4>
+                    <p style="margin: 0; color: #666;">Yes, we provide professional installation by certified technicians and comprehensive operator training at no extra cost.</p>
+                </div>
+
+                <div style="background: var(--white); padding: 25px; margin-bottom: 20px; border-radius: 5px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 4px solid var(--deep-red);">
+                    <h4 style="color: var(--deep-red); margin-bottom: 10px;">What is your payment policy?</h4>
+                    <p style="margin: 0; color: #666;">We offer flexible payment options including 50% advance and 50% on delivery, or customized payment terms for bulk orders. Contact us to discuss options suitable for your business.</p>
+                </div>
+
+                <div style="background: var(--white); padding: 25px; margin-bottom: 20px; border-radius: 5px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 4px solid var(--deep-red);">
+                    <h4 style="color: var(--deep-red); margin-bottom: 10px;">How long does delivery take?</h4>
+                    <p style="margin: 0; color: #666;">Standard delivery is 2-4 weeks from order confirmation, depending on machine type and customization. Expedited delivery options are available.</p>
+                </div>
+
+                <div style="background: var(--white); padding: 25px; margin-bottom: 20px; border-radius: 5px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 4px solid var(--deep-red);">
+                    <h4 style="color: var(--deep-red); margin-bottom: 10px;">Do you provide spare parts?</h4>
+                    <p style="margin: 0; color: #666;">Yes, we maintain an inventory of spare parts and can ship them quickly. We also offer maintenance packages to ensure your machinery runs optimally.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CTA SECTION ==================== -->
+    <section class="section-padding" style="background: linear-gradient(135deg, var(--matte-black) 0%, var(--dark-grey) 100%); color: var(--white); text-align: center;">
+        <div class="container">
+            <h2 style="color: var(--golden-wheat); margin-bottom: 30px;">Still Have Questions?</h2>
+            <p style="font-size: 1.1rem; margin-bottom: 40px; color: #ccc; max-width: 600px; margin-left: auto; margin-right: auto;">Reach out to our team directly via phone or fill out the contact form above. We're ready to help you find the perfect machinery solution for your business.</p>
+            <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                <a href="tel:+919773384302" class="btn btn-primary">Call Us Now</a>
+                <a href="#contact" class="btn btn-secondary">Send Message</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Swastik Foods Machinery</h4>
+                    <p>Premium industrial food machinery manufacturer based in Ajmer, Rajasthan.</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/swastikfoodsmachinery" target="_blank">f</a>
+                        <a href="https://facebook.com/swastikfoodsmachinery" target="_blank">📘</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="products.html">Chapati Making Machine</a></li>
+                        <li><a href="products.html">Dough Kneading & Cutting</a></li>
+                        <li><a href="contact.html">Custom Solutions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Sister Company</h4>
+                    <p><strong>Sarveshwar Machine Tools</strong><br>Large Kitchen Machinery Solutions</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 <span class="brand">Swastik Foods Machinery</span>. All rights reserved. | Ajmer, Rajasthan</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../js/script.js"></script>
+</body>
+</html>
