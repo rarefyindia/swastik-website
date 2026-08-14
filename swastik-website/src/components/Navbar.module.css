@@ -1,0 +1,126 @@
+.navbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  height: var(--nav-height);
+  display: flex;
+  align-items: center;
+  background: transparent;
+  transition: background 0.35s ease, backdrop-filter 0.35s ease, box-shadow 0.35s ease;
+}
+
+.scrolled {
+  background: rgba(26, 26, 26, 0.72);
+  backdrop-filter: blur(14px) saturate(140%);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+}
+
+.inner {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.logoLink {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.logo {
+  height: 55px;
+  width: auto;
+}
+
+.logoFallback {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.3rem;
+  color: var(--color-white);
+}
+.logoAccent { color: var(--color-accent); }
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+}
+
+.link {
+  color: var(--color-white);
+  font-weight: 500;
+  font-size: 0.92rem;
+  padding: 10px 14px;
+  border-radius: 999px;
+  transition: background 0.2s ease, color 0.2s ease;
+  opacity: 0.85;
+}
+
+.link:hover { opacity: 1; background: rgba(255,255,255,0.08); }
+
+.active {
+  opacity: 1;
+  color: var(--color-accent);
+  background: rgba(242, 169, 0, 0.12);
+}
+
+.ctaBtn {
+  flex-shrink: 0;
+  padding: 12px 24px;
+  font-size: 0.88rem;
+}
+
+.mobileCallBtn { display: none; }
+
+.hamburger {
+  display: none;
+  background: transparent;
+  color: var(--color-white);
+  padding: 6px;
+}
+
+@media (max-width: 960px) {
+  .ctaBtn { display: none; }
+  .hamburger { display: inline-flex; }
+
+  .links {
+    position: fixed;
+    top: var(--nav-height);
+    left: 0; right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    background: rgba(13, 13, 13, 0.97);
+    backdrop-filter: blur(14px);
+    padding: 12px 24px 28px;
+    gap: 4px;
+    transform: translateY(-12px);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+  }
+
+  .linksOpen {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .link { padding: 14px 10px; font-size: 1rem; }
+
+  .mobileCallBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 12px;
+    padding: 14px;
+    border-radius: 10px;
+    background: var(--color-primary);
+    color: var(--color-white);
+    font-weight: 700;
+  }
+}

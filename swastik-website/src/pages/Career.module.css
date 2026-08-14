@@ -1,0 +1,98 @@
+.perkGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+.perkCard {
+  background: var(--color-white);
+  border: 1px solid var(--color-grey);
+  border-radius: var(--radius-md);
+  padding: 28px 22px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.perkCard:hover { transform: translateY(-6px); box-shadow: var(--shadow-card); }
+.perkIcon { color: var(--color-primary); margin-bottom: 14px; }
+.perkCard h3 { font-size: 1rem; margin-bottom: 8px; }
+.perkCard p { font-size: 0.86rem; }
+
+.openingsSection { background: var(--color-grey); }
+.jobList { display: flex; flex-direction: column; gap: 16px; }
+.jobCard {
+  background: var(--color-white);
+  border-radius: var(--radius-md);
+  padding: 24px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  box-shadow: var(--shadow-card);
+}
+.jobCard h3 { font-size: 1.08rem; margin-bottom: 8px; }
+.jobTags { display: flex; gap: 16px; flex-wrap: wrap; }
+.jobTags span {
+  display: flex; align-items: center; gap: 6px;
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+}
+
+.applyBtn {
+  background: var(--color-accent);
+  color: #000;
+  font-weight: 700;
+  padding: 12px 26px;
+  border-radius: 999px;
+  transition: background 0.25s ease, transform 0.25s ease;
+  flex-shrink: 0;
+}
+.applyBtn:hover { background: var(--color-accent-light); transform: translateY(-2px); }
+
+/* FORM */
+.form {
+  max-width: 780px;
+  background: var(--color-white);
+  border: 1px solid var(--color-grey);
+  border-radius: var(--radius-lg);
+  padding: 40px;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.field, .fieldFull {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-dark);
+}
+.fieldFull { margin-bottom: 24px; }
+
+.field input, .field select, .fieldFull textarea, .fieldFull input {
+  border: 1px solid #D8D8D8;
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 0.92rem;
+  font-family: var(--font-body);
+  font-weight: 400;
+  color: var(--color-dark);
+  background: var(--color-white);
+}
+.field input:focus, .field select:focus, .fieldFull textarea:focus {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 1px;
+}
+
+.successMsg { color: #1b7a3d; font-weight: 600; margin-top: 16px; }
+.errorMsg { color: var(--color-primary); font-weight: 600; margin-top: 16px; }
+
+@media (max-width: 992px) {
+  .perkGrid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .perkGrid { grid-template-columns: 1fr; }
+  .formGrid { grid-template-columns: 1fr; }
+  .form { padding: 26px; }
+  .jobCard { flex-direction: column; align-items: flex-start; }
+}

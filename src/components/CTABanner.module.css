@@ -1,0 +1,35 @@
+.cta {
+  background: var(--gradient-card-hover);
+  padding: 64px 0;
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.heading {
+  color: var(--color-white);
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  max-width: 560px;
+}
+
+.subtext {
+  color: rgba(255,255,255,0.85);
+  margin-top: 10px;
+  max-width: 480px;
+}
+
+.actions {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.actions a:last-child {
+  background: var(--color-accent);
+}
+.actions a:last-child:hover { background: var(--color-accent-light); }

@@ -1,0 +1,161 @@
+:root {
+  /* Brand palette */
+  --color-primary: #C62828;
+  --color-primary-dark: #8B0000;
+  --color-accent: #F2A900;
+  --color-accent-light: #FFD700;
+  --color-dark: #1A1A1A;
+  --color-dark-deep: #0D0D0D;
+  --color-grey: #E5E5E5;
+  --color-white: #FFFFFF;
+  --color-text-muted: #6B6B6B;
+
+  /* Gradients */
+  --gradient-hero: linear-gradient(135deg, #1A1A1A 0%, #2D0000 50%, #C62828 100%);
+  --gradient-gold: linear-gradient(135deg, #F2A900 0%, #FFD700 100%);
+  --gradient-dark: linear-gradient(180deg, #1A1A1A 0%, #0D0D0D 100%);
+  --gradient-card-hover: linear-gradient(135deg, #C62828 0%, #8B0000 100%);
+
+  /* Type */
+  --font-heading: 'Poppins', 'Inter', sans-serif;
+  --font-body: 'Inter', 'Poppins', sans-serif;
+
+  /* Layout */
+  --max-width: 1280px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.12);
+  --shadow-card-hover: 0 20px 45px rgba(198, 40, 40, 0.25);
+  --nav-height: 78px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--color-dark);
+  background: var(--color-white);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.15;
+}
+
+p { margin: 0; line-height: 1.65; color: var(--color-text-muted); }
+
+a { text-decoration: none; color: inherit; }
+
+img { max-width: 100%; display: block; }
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+ul { list-style: none; margin: 0; padding: 0; }
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section {
+  padding: 96px 0;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  color: var(--color-primary);
+  margin-bottom: 14px;
+}
+
+.section-heading {
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  margin-bottom: 16px;
+}
+
+.section-sub {
+  font-size: 1.05rem;
+  max-width: 640px;
+  margin-bottom: 48px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 15px 32px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+  white-space: nowrap;
+}
+
+.btn:hover { transform: translateY(-3px); }
+
+.btn-primary {
+  background: var(--color-primary);
+  color: var(--color-white);
+  box-shadow: 0 12px 24px rgba(198, 40, 40, 0.35);
+}
+.btn-primary:hover { background: var(--color-primary-dark); }
+
+.btn-outline-gold {
+  background: transparent;
+  border: 2px solid var(--color-accent);
+  color: var(--color-accent);
+}
+.btn-outline-gold:hover { background: var(--color-accent); color: var(--color-dark); }
+
+.btn-dark {
+  background: var(--color-dark);
+  color: var(--color-white);
+}
+.btn-dark:hover { background: var(--color-dark-deep); }
+
+/* Call Now / Read More / Apply Now text must render BLACK per brief */
+.btn-black-text {
+  color: #000 !important;
+}
+
+.btn-whatsapp {
+  background: #25D366;
+  color: #ffffff;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .section { padding: 64px 0; }
+}

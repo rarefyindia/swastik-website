@@ -1,0 +1,172 @@
+=== MACHINE / PRODUCT IMAGES ===
+Folder: public/images/machines/
+
+-- Roti Making Machines --
+rr-300-chapati-making-machine.jpg   <-  RR-300 Chapati Making Machine
+rr-500-chapati-making-machine.jpg   <-  RR-500 Chapati Making Machine
+rr-700-chapati-making-machine.jpg   <-  RR-700 Chapati Making Machine
+rr-1000-chapati-making-machine.jpg   <-  RR-1000 Chapati Making Machine
+rr-2000-chapati-making-machine.jpg   <-  RR-2000 Chapati Making Machine
+hrr-1000-chapati-making-machine.jpg   <-  HRR-1000 Chapati Making Machine
+chapati-pressing-machine.jpg   <-  Chapati Pressing Machine
+
+-- Dough Machines --
+2-in-1-dough-kneader-ball-cutter.jpg   <-  2-in-1 Dough Kneader + Ball Cutter
+ball-cutting-machine.jpg   <-  Ball Cutting Machine
+2-kg-domestic-dough-kneader.jpg   <-  2 KG Domestic Dough Kneader
+5-kg-dough-kneader.jpg   <-  5 KG Dough Kneader
+5-kg-dough-kneader-deluxe.jpg   <-  5 KG Dough Kneader Deluxe
+10-kg-dough-kneader.jpg   <-  10 KG Dough Kneader
+10-kg-dough-kneader-deluxe.jpg   <-  10 KG Dough Kneader Deluxe
+15-kg-dough-kneader.jpg   <-  15 KG Dough Kneader
+15-kg-dough-kneader-deluxe.jpg   <-  15 KG Dough Kneader Deluxe
+20-25-kg-dough-kneader.jpg   <-  20/25 KG Dough Kneader
+30-kg-dough-kneader.jpg   <-  30 KG Dough Kneader
+50-kg-dough-kneader.jpg   <-  50 KG Dough Kneader
+15-25-kg-dough-kneader-rectangle.jpg   <-  15-25 KG Dough Kneader Rectangle
+
+-- Potato & Banana Chips Machinery --
+potato-peeler-machine.jpg   <-  Potato Peeler Machine
+manual-potato-chips-machine.jpg   <-  Manual Potato Chips Machine
+automatic-potato-chips-machine.jpg   <-  Automatic Potato Chips Machine
+2-in-1-banana-potato-chips-machine.jpg   <-  2-in-1 Banana & Potato Chips Machine
+oil-or-hydro-dryer-machine.jpg   <-  Oil or Hydro Dryer Machine
+coating-pan-flavoring-machine.jpg   <-  Coating Pan / Flavoring Machine
+band-sealer-machine-with-nitrogen-flushing.jpg   <-  Band Sealer Machine with Nitrogen Flushing
+
+-- Farsan & Namkeen Machinery --
+besan-mixer-machine.jpg   <-  Besan Mixer Machine
+namkeen-machine.jpg   <-  Namkeen Machine
+nylon-sev-machine.jpg   <-  Nylon Sev Machine
+electric-batch-fryer.jpg   <-  Electric Batch Fryer
+oil-or-hydro-dryer-machine-tilting.jpg   <-  Oil or Hydro Dryer Machine Tilting
+masala-namkeen-mixer-machine.jpg   <-  Masala / Namkeen Mixer Machine
+continuous-band-sealer-machine.jpg   <-  Continuous Band Sealer Machine
+fafda-machine.jpg   <-  Fafda Machine
+
+-- Garlic Processing Machinery --
+garlic-bulb-breaker-machine.jpg   <-  Garlic Bulb Breaker Machine
+small-garlic-peeler-machine.jpg   <-  Small Garlic Peeler Machine
+chutney-machine-paste-making-machine.jpg   <-  Chutney Machine / Paste Making Machine
+
+-- Juicer Machinery --
+multi-juicer-machine.jpg   <-  Multi Juicer Machine
+sugarcane-juicer-machine.jpg   <-  Sugarcane Juicer Machine
+fruit-juicer-machine.jpg   <-  Fruit Juicer Machine
+mango-pulp-machine.jpg   <-  Mango Pulp Machine
+
+-- Hotel & Catering Machinery --
+gravy-machine.jpg   <-  Gravy Machine
+cabbage-cutting-machine.jpg   <-  Cabbage Cutting Machine
+onion-slicer-machine.jpg   <-  Onion Slicer Machine
+vegetable-cutting-machine.jpg   <-  Vegetable Cutting Machine
+vegetable-chopper-machine.jpg   <-  Vegetable Chopper Machine
+onion-chili-cutting-machine.jpg   <-  Onion / Chili Cutting Machine
+kadukas-machine.jpg   <-  Kadukas Machine
+salad-cutting-machine.jpg   <-  Salad Cutting Machine
+heavy-duty-mixer-grinder.jpg   <-  Heavy Duty Mixer Grinder
+
+-- Grinding & Pulveriser Machinery --
+1-hp-pulveriser.jpg   <-  1 HP Pulveriser
+2-hp-pulveriser.jpg   <-  2 HP Pulveriser
+3-hp-pulveriser.jpg   <-  3 HP Pulveriser
+5-hp-pulveriser.jpg   <-  5 HP Pulveriser
+instant-dry-grinder-400gm.jpg   <-  Instant Dry Grinder 400gm
+instant-dry-grinder-1000gm.jpg   <-  Instant Dry Grinder 1000gm
+instant-dry-grinder-2000gm.jpg   <-  Instant Dry Grinder 2000gm
+instant-dry-grinder-3000gm.jpg   <-  Instant Dry Grinder 3000gm
+
+-- Oil Mill Machinery --
+400-watt-oil-press-machine.jpg   <-  400 Watt Oil Press Machine
+1200-watt-oil-press-machine.jpg   <-  1200 Watt Oil Press Machine
+2000-watt-oil-press-machine.jpg   <-  2000 Watt Oil Press Machine
+
+-- Snacks & Fast Food Machinery --
+idly-dhokla-steamer.jpg   <-  Idly / Dhokla Steamer
+khaman-dhokla-steamer.jpg   <-  Khaman Dhokla Steamer
+samosa-patti-machine.jpg   <-  Samosa Patti Machine
+french-fry-cutting-machine-manual.jpg   <-  French Fry Cutting Machine Manual
+french-fries-cutting-machine-electric.jpg   <-  French Fries Cutting Machine Electric
+manual-machurian-machine.jpg   <-  Manual Machurian Machine
+electric-pizza-oven.jpg   <-  Electric Pizza Oven
+sandwich-griller.jpg   <-  Sandwich Griller
+sandwich-toaster.jpg   <-  Sandwich Toaster
+deep-fryer.jpg   <-  Deep Fryer
+electric-kadai.jpg   <-  Electric Kadai
+dosa-bhatti.jpg   <-  Dosa Bhatti
+chapati-bhatti.jpg   <-  Chapati Bhatti
+gas-range.jpg   <-  Gas Range
+bain-marie.jpg   <-  Bain Marie
+
+-- Dairy Equipment --
+gulab-jamun-machine.jpg   <-  Gulab Jamun Machine
+besan-laddu-machine.jpg   <-  Besan Laddu Machine
+kaju-musti-machine.jpg   <-  Kaju Musti Machine
+halwa-machine.jpg   <-  Halwa Machine
+kaju-paste-machine.jpg   <-  Kaju Paste Machine
+khoya-machine.jpg   <-  Khoya Machine
+dry-fruit-slicer-machine.jpg   <-  Dry Fruit Slicer Machine
+dry-fruit-tukda-machine.jpg   <-  Dry Fruit Tukda Machine
+dry-fruit-powder-machine.jpg   <-  Dry Fruit Powder Machine
+peanut-butter-machine.jpg   <-  Peanut Butter Machine
+roasting-machine.jpg   <-  Roasting Machine
+papad-rolling-machine.jpg   <-  Papad Rolling Machine
+valona-madhani-machine.jpg   <-  Valona / Madhani Machine
+
+-- Imported Machinery --
+electric-sandwich-griller.jpg   <-  Electric Sandwich Griller
+electric-bread-toaster.jpg   <-  Electric Bread Toaster
+jtc-electric-blender.jpg   <-  JTC Electric Blender
+electric-popcorn-machine.jpg   <-  Electric Popcorn Machine
+electric-food-warming-showcase.jpg   <-  Electric Food Warming Showcase
+electric-juice-dispenser.jpg   <-  Electric Juice Dispenser
+electric-soup-pot.jpg   <-  Electric Soup Pot
+planetary-mixer.jpg   <-  Planetary Mixer
+
+=== CLIENT LOGOS ===
+Folder: public/images/clients/
+
+ram-mandir.jpg   <-  Ram Mandir
+golden-temple.jpg   <-  Golden Temple
+khatu-shyam-mandir.jpg   <-  Khatu Shyam Mandir
+iskcon.jpg   <-  ISKCON
+indian-army.jpg   <-  Indian Army
+bhartiya-vayu-sena.jpg   <-  Bhartiya Vayu Sena
+nalco.jpg   <-  NALCO
+tata-steel.jpg   <-  Tata Steel
+haldiram-s.jpg   <-  Haldiram's
+taj-hotels.jpg   <-  TAJ Hotels
+clarks-resort.jpg   <-  Clarks Resort
+platinum-hotel.jpg   <-  Platinum Hotel
+
+=== CERTIFICATE IMAGES ===
+Folder: public/images/certificates/
+
+iso-9001-2015.jpg   <-  ISO 9001:2015
+rites-certified.jpg   <-  RITES Certified
+nabl-certified.jpg   <-  NABL Certified
+oem-certified.jpg   <-  OEM Certified
+
+=== TEAM PHOTOS ===
+Folder: public/images/team/
+
+manish.jpg   <-  Mr. Manish Sharma
+atul.jpg   <-  Atul Sir
+team-member-3.jpg   <-  Team Member 3
+team-member-4.jpg   <-  Team Member 4
+team-member-5.jpg   <-  Team Member 5
+team-member-6.jpg   <-  Team Member 6
+team-member-7.jpg   <-  Team Member 7
+team-member-8.jpg   <-  Team Member 8
+team-member-9.jpg   <-  Team Member 9
+team-member-10.jpg   <-  Team Member 10
+team-member-11.jpg   <-  Team Member 11
+team-member-12.jpg   <-  Team Member 12
+
+=== FOUNDER PHOTO ===
+Folder: public/images/founder/
+manish-sharma.jpg   <-  Mr. Manish Sharma
+
+=== LOGO ===
+Folder: public/images/logo/
+Swastik-logo.png   <-  Company logo (PNG, transparent background, ~55px tall works best)
